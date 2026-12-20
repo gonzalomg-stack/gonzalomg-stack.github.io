@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-19T19:08:42Z",
+ "updated": "2026-12-20T10:53:51Z",
  "count": 250,
  "sources": [
+  "20 Minutos",
   "AFP.com",
   "ATC Network",
   "Aero-News Network",
@@ -10,15 +11,13 @@
   "AeroTime",
   "Aerospace Global News",
   "Air Cargo News",
-  "Air Cargo Week",
   "Air Data News",
   "Airbus",
-  "American Machinist",
   "Andalucía Información",
   "Arise News",
+  "Asian Aviation",
   "Avi-Go",
   "AviTrader Aviation News",
-  "Aviación Digital",
   "Aviation Business News",
   "Aviation International News",
   "Aviation Nepal",
@@ -30,43 +29,43 @@
   "COMPUTERWORLD ESPAÑA",
   "COPE",
   "Cadena SER",
-  "Canal Extremadura",
   "ChemAnalyst",
   "ColombiaOne.com",
-  "Condé Nast Traveller Middle East",
   "Corporate Jet Investor",
   "Corresponsables",
   "Curly Tales",
   "Córdoba Buenas Noticias",
+  "Decode Civils",
+  "Defence Industry Europe",
   "Deia",
   "Diario de Avisos",
   "Diario de Ibiza",
-  "Diario en Positivo",
+  "Dj's Aviation",
   "EFE - Agencia de noticias",
-  "EIN News",
+  "ESA",
   "ET TravelWorld",
   "Economía Digital",
   "El Nacional.cat",
+  "El Periódico",
   "Emisoras Musicales",
   "Europa Press",
   "FLYING Magazine",
   "Faro de Vigo",
-  "Fibwi Diario",
   "FlightGlobal",
   "Flightradar24",
+  "Fortune",
   "France 24",
   "FreightWaves",
   "Global Banking & Finance Review",
   "Gujarat Samachar",
-  "Hydrocarbon Engineering",
   "Iceland Monitor",
   "Iceland Review",
-  "Información Logística",
   "Insurance Journal",
   "International Civil Aviation Organization",
   "Key Aero",
   "LEADERSHIP Newspapers",
   "Legal 500",
+  "Libertad Digital",
   "Livemint",
   "Manorama Yearbook",
   "Merca2.es",
@@ -78,7 +77,6 @@
   "Preferente.com",
   "Qué.es",
   "Reuters",
-  "SITA",
   "Simple Flying",
   "THISDAYLIVE",
   "TRT World",
@@ -99,17 +97,264 @@
   "VilaPress",
   "World Socialist Web Site",
   "Yahoo Finance",
-  "Yicai Global",
   "aviationtoday.in",
   "avioradar.net",
-  "cn.dailyeconomic.com",
   "https://internationalfinance.com/",
   "vijesti.me",
   "İlke Haber Ajansı",
-  "Цензор.НЕТ",
   "سانا"
  ],
  "items": [
+  {
+   "id": "7a8e22548dd7",
+   "title": "Here’s How Much More Range The Boeing 787-9 Has Compared To The Airbus A330-900",
+   "summary": "Both aircraft are capable of flying long distances, but which comes out on top?",
+   "url": "https://simpleflying.com/how-much-more-range-boeing-787-9-vs-the-airbus-a330neo/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-20T10:15:17Z"
+  },
+  {
+   "id": "fd5f03c8d71d",
+   "title": "Emirates Is Spending $5 Billion To Fix A Business Class Mistake It Made A Decade Ago",
+   "summary": "Can Emirates bring itself back to the very top of global business class offerings? Its latest retrofit project aims to achieve just that.",
+   "url": "https://simpleflying.com/emirates-is-spending-5-billion-fix-business-mistake-decade-ago/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2026-12-20T10:15:17Z"
+  },
+  {
+   "id": "c0dea88cb914",
+   "title": "Vietjet to receive 14 new aircraft in 14 days after reported settlement with lessor",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXpzTFZzMFJ0emZ3Z3BESTBCZVN4a2g4X25FVnRlTlphemlkTHdBNnlxQU5QR1NrOEduTzdfMGhSNzlwX2x1aGhmQTd1c05uTlZkdWsxRUZfR24xaWdMOGd2ajk1Q0dCcWhncmUwV2ZMdThaVFp3SFlxeE80aU9NZXlCTVpqbWVEdElxd2NGNVprNlVIcFNLZExCaUdzMnZoNndyeVlwYnlVc2I2VmpRQlZB?oc=5",
+   "source": "Air Data News",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2026-12-20T10:11:47Z"
+  },
+  {
+   "id": "505da049a64f",
+   "title": "Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival",
+   "summary": "Air Canada has completed the Boeing Dreamliner pack with the arrival of its first 787-10, joining an exclusive…",
+   "url": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival",
+   "source": "AeroTime",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-20T10:00:58Z"
+  },
+  {
+   "id": "cd4d29bb3437",
+   "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
+   "summary": "The pilots reported airspeed swings of 30 knots before deciding to turn back to the US.",
+   "url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Safety",
+   "published": "2026-12-20T09:05:05Z"
+  },
+  {
+   "id": "2628fcf4f868",
+   "title": "The Pilot Mix-Up That Can Send Air Traffic Controllers Into Panic Over Flight Hijacking",
+   "summary": "A single transponder mistake can trigger fighter jet scrambles. Discover why squawk 7500 causes such a serious aviation security response.",
+   "url": "https://simpleflying.com/pilot-mix-up-send-air-traffic-controllers-panic-flight-hijacking/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "ATM & Airspace",
+   "published": "2026-12-20T08:00:17Z"
+  },
+  {
+   "id": "03543e886cd8",
+   "title": "Qatar’s Controversial New Airbus Aircraft",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CM1RNY1ljTzl0cUVaM3JlaERaWEkyaDUtbjJCU2xYczJta0VfWFlQWHlSQkJ6cDVHQXVsS2lkRjVxRS14UjQ1Z2hnd3d5LVgwSTBfOGVhREs5LUZaRjVJbnVidUlRWWRJVUpWVEx0VllPSE0?oc=5",
+   "source": "Dj's Aviation",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-20T07:10:44Z"
+  },
+  {
+   "id": "1e14633dcc62",
+   "title": "Wick (WIC) (EGPC) arrivals, departures, routes and reviews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03X2IybFV0V2dMWmhlcTJpa1hPZFRuZ2RtRWQxVTdHX1ZrMmpYdXByOWVPUExLV09PT0s2X3IwY0VIb3RIOFUtaUlmS1dlTzFCYWluZXhRT2Zub01DTmpRQnJWRng5WnBnYmxtXzF3?oc=5",
+   "source": "Flightradar24",
+   "lang": "en",
+   "category": "Routes",
+   "published": "2026-12-20T06:00:29Z"
+  },
+  {
+   "id": "1173f91e21a2",
+   "title": "El plan de gestión del Govern sitúa a Aena como pieza clave en el futuro del Delta del Llobregat",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVFWXhCOHRGWWVQcE5UWmo0MDNCWnVIM2k0SDZDZlpQcHI5WGNmelJrUGR0UVgyblpxWXN6WnVyOVdCWFowNVlHMmFHb3ZUYTBKOTIzck4tMEhYTVhhZDRLcndfQ2s1aFNpbF9vWU1TTGJ2d09uNHJmcVNfTTFjM3BDN3JFQ0tfa0pYY2prZ1ptQXNBRnVPQUZIeTk3amdTaG5ibVNhMDFKcmxOZ0o1bWJvNm1ad9IBtgFBVV95cUxNS1ZHRTRKTnhaZFRjSjR2c0tSWm1ldGRJV0N2ZXo3RG1Gd1huaFRnbURQZTFZQ3R1cXpOWWFHaFM5ZnFhSjBGd3pxUkpFUF9WQ0N5S1ktZ09CVVBheFE3THB4VlVVS0RZbUZ2VlRvTXlBMTZzQnB6a25RaC0tNDdkZzBkc2RKd1o2ZHUxckNNV2ZDeko0dl90bXZXU0cta2lHeG9fWHc0c2pGa1llVHZoVkpVOExEQQ?oc=5",
+   "source": "El Periódico",
+   "lang": "es",
+   "category": "Airports",
+   "published": "2026-12-20T05:01:30Z"
+  },
+  {
+   "id": "ca9d3adcf884",
+   "title": "The FAA Findings That Made It Decide To Ban Airbus A220 Takeoffs In Frozen Fog",
+   "summary": "A220 aircraft may not have experienced direct incidents, but the potential for catastrophe is too large to ignore.",
+   "url": "https://simpleflying.com/faa-findings-decide-ban-airbus-a220-takeoffs-frozen-fog/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Safety",
+   "published": "2026-12-20T05:00:17Z"
+  },
+  {
+   "id": "6bb72f02bdd4",
+   "title": "IATA: Oman, Saudi and Syrian Airspaces Handle Double to Triple Normal Traffic as Middle East Disruption Adds 73.3 Million km",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93TzJuSkR0OTg4dU8xV1hLMU5lVnI4WS1aRjNFTHN5ZS10UE1sUnRxcGhFQzNUV2pWZ3YxX0FvUmI1RzNwN1d4MTNOcTlMcVJXb0FyMmRsT3c3OVQ3bjdkT1ZDUWZValFVeFgxRmxFZUpUdFk?oc=5",
+   "source": "Avi-Go",
+   "lang": "en",
+   "category": "ATM & Airspace",
+   "published": "2026-12-20T04:35:16Z"
+  },
+  {
+   "id": "ceb613827ac5",
+   "title": "Tinubu Names NCAA Director, Egua, Nigeria’s New Representative To ICAO Council",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1dyRVdOdjBtWVhlQTNOdlpPZHdrTUwwdzk0QXBOZ2dWVDFVM2xma1puNmhTbUV5YVFHblVXTWNJckRtclpyRnN4dVM0NHdoRTU4U3pTSlNjMGFUc2JOLVlsTXBFM2U1cGxrM3FBdDUxelROR0J2bnhxNGg1WHJicTluSG1sS2l3RURRUzlkZEZ1OFBnTVhjck95WDhhODA?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "lang": "en",
+   "category": "Regulation",
+   "published": "2026-12-20T03:31:17Z"
+  },
+  {
+   "id": "b8ac32027744",
+   "title": "New York-Bound Delta Airbus A330 Diverts To Dallas After Bleed Air Faults Hit Both Engines",
+   "summary": "Passengers continued to JFK on a replacement A330, arriving more than 11 hours after the scheduled time.",
+   "url": "https://simpleflying.com/delta-airbus-airbus-a330-diverts-dallas-bleed-air-faults-engines/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Routes",
+   "published": "2026-12-20T03:29:55Z"
+  },
+  {
+   "id": "e41d66b8b092",
+   "title": "Aircraft accident investigation: AAIB, India's rules and ICAO Annex 13",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMGlLS3d6aVNab2ExX19pdl9uNVBDb1FqZ3Z6RDFTYzN1OFRQX054UlR2alhLTWtra2VCX0xSNUMzUlBZMFhLM1U3d0FickhDa3BucUJLcnl3MzY3Q1VnVERkTGlrRkoxdktLN0JvMnFNVlpBbXVRQ2VXYjk0UHl1VEc1WkJwX3VDd3RLWWZqTnMtWldoaTk5aXpoUks3ellVbTVwcVRCdFdnZ3c0QlJOVEtZZEstVnZHVGFhcFZBRTV1R3ktUXR3LTdMcGgxLThJR3pwSmlfbGJtclZ2NTF4SjZtQmVrNXlFdXRqSGFXVDdVdw?oc=5",
+   "source": "Decode Civils",
+   "lang": "en",
+   "category": "Safety",
+   "published": "2026-12-20T01:30:05Z"
+  },
+  {
+   "id": "50e0c1489cb9",
+   "title": "Air India flies first international commercial flight on indigenous sustainable aviation fuel",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQblg0S2tYdU91UThHNkRiT0J1cFR0VkRNOHQ5NWZSUy1pWk05TmluYWpWODl5OEJ4cXY0X1Y0QkViclM0Wm93RmpTOFVjM3d5MnFvV1VaVVk4a2JBbGEyQUJXSXh4ODBHQ3FtSmVxdzE1VEFpUjk2RlpndGdLNWRtOUZfamhzSk92QzdQYWg4empKYlR5cjRLS192eTVuemdvZEttQ3JrNlEtNThoTHRQU0M1ZTBlM0hIclkxUWdfMkxXRWF5Ym42c0FWRExRTVM1R2FVVVBOOE91a09xRUt3cDlzUGE2dklpU0RhQm9IeVhMZm1CM1pYQk56ZFhlTWRETlE?oc=5",
+   "source": "Decode Civils",
+   "lang": "en",
+   "category": "Sustainability",
+   "published": "2026-12-20T01:30:01Z"
+  },
+  {
+   "id": "079f1232ff6a",
+   "title": "Canarias registrará más de 32.000 vuelos de Aena en una Navidad marcada por la huelga",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeXpNS0pXZDVHdTlfSWxpajdrVUt0b0RIaWxpNUZRSlA0ZjNGZXBUS1lzZ1RtRm41T3NKdWlPUjU1T0dFZXZKa3RSX19MakMtZjFIb1BQdjh1eEZzcnhHc0c5blpKOHhENm1kV0NzajFfQkFodVJwRjB6MVd6a3VEY21qZ0lFWFJYQURWam5hV3JZTy1EYXdHektMa0tHWWlUTENGdlY3YzVCaWVGWXM4NTFKRTBBdTR6Rm94c0hMVmFjVk1XVXJ6QTVSbFdjWllCckpwUHdiVkp5b2VuYU5j0gHqAUFVX3lxTE85ZHhBdkx3ZjZpWWh0cEwtQXJLNFNfSFZJcDFYelRoOEI0d1F0N2syMm5xYk5VSmtWTnZCVzd4dWVxS0VITmFoM1duNFVHQTNmam9vejRtQnVwemotMjZieWd5OEVMSjlCMTZWT0VCQ3lxVXZFOVROMm1NaGhwdmtRcTl4V1JxaWY2LW1nQUtEaWZKZnlYaGVSeG9vYmNqTTJzbkRuSHVzX0d5M1pmOVN1amdubzRUY3V6N1dJZjdjaF9XLUtoODRJaDhGT0N6Zk9LMmNjNUFyajVrS2ZJbG5FaDd3bVRubE05QQ?oc=5",
+   "source": "Libertad Digital",
+   "lang": "es",
+   "category": "ATM & Airspace",
+   "published": "2026-12-20T00:22:38Z"
+  },
+  {
+   "id": "c53b92cbf81e",
+   "title": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWVwVnZpR2N4NlJkOXpPTGdLcEp0TFZRNnE4NzE3VC1jZ1k0NGtsV1M1Tnc5QUIzeWVHcU4waEhGYXFRbWNOUnRtV242bHN6MnE0OVp0MW9uaE1yT0VHaFA4NE1LRVlMa3Y5a1hCY0NNYmdHWjJQTm4yVkt4MGpGakNoU0xSVVJzRlB6b1NkcXFjeU95eWtucmVRYy1iZy14NkNqT3pMSzN5bVg0Z0QySGRiZXB0SG9WMFpfOE5RSWVlX3VWQ1pqZGt4TQ?oc=5",
+   "source": "Fortune",
+   "lang": "en",
+   "category": "Safety",
+   "published": "2026-12-19T23:55:00Z"
+  },
+  {
+   "id": "0ed3e4dacfe1",
+   "title": "Boeing Painted \"Super Airbus\" On An Early 747 That It Could Never Do Now",
+   "summary": "Japan's 747-100SR helped JAL and ANA meet growing demand for domestic air travel, leaving a lasting mark on the country's aviation history.",
+   "url": "https://simpleflying.com/boeing-painted-super-airbus-early-747s-never-do-now/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-19T23:00:17Z"
+  },
+  {
+   "id": "ee33a2a31923",
+   "title": "Delta Passenger Flushes Wedding Ring Down A320 Toilet, Leaving Pilots Unsure Of Policy",
+   "summary": "The crew contacted ground operations after the ring entered the A320’s vacuum-powered waste system, leaving its recovery uncertain.",
+   "url": "https://simpleflying.com/delta-passenger-wedding-ring-a320-toilet-pilots-policy/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2026-12-19T22:50:21Z"
+  },
+  {
+   "id": "db67d78aec65",
+   "title": "How Much Bigger Is The Airbus A350 Than The Boeing 787 Dreamliner?",
+   "summary": "A side-by-side look at two of the top widebodies.",
+   "url": "https://simpleflying.com/airbus-a350-how-much-bigger-than-the-boeing-787-dreamliner/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-19T22:31:17Z"
+  },
+  {
+   "id": "b3236c635ebf",
+   "title": "Aircalin takes delivery of its first Airbus A350-900",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQUxlaFJNS1JubnlheGczejRGY1BaNEhVX3RnSFhEWU5ocmhjQWpVenoxT0xZdWdQejJRV0RqWUxrdmdxS0ZsYmhtTFY2NGI2bEJaMjA5Nk10SDBFMmJnZi02b2dUT0UzNll6U0hOWWxmTWQ3WWZwRXA0QXNKbmdrR0FuU3NRZVNnN1JUTA?oc=5",
+   "source": "Asian Aviation",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-19T22:19:36Z"
+  },
+  {
+   "id": "a7e3eaeab748",
+   "title": "Who Still Flies the Boeing 747 in 2026?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aM09CTTFNdWlrY3IyUVJnWEVzd0RySVpCVU4wTHZ4TVo1alNvRUhjUVo1VE44UGxSV1F6N2lEMl9JSmFJa1lyN2hYbVg1WTJkLWE5Y1lfcy1tOW80MWtRU0o4MUsxU3dpbkx3WTJ1eFlIMTFwM3lB?oc=5",
+   "source": "The Aviation Hub",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2026-12-19T22:04:42Z"
+  },
+  {
+   "id": "6bd3e846fa26",
+   "title": "Etihad Postpones Congo / Zimbabwe Launch to NW27",
+   "summary": "Published at 0500PCT / 1200GMT 19DEC26 Etihad Airways in recent schedule update posted planned service launch to 3 African cities by 7 months, namely Harare, Kinshasa and Lubumbashi. Revised launch dates as follows. Abu Dhabi – Harare – Lubumbashi – Abu Dhabi eff 03NOV27 3…",
+   "url": "https://www.aeroroutes.com/eng/261219-eyyr27af",
+   "source": "AeroRoutes",
+   "lang": "en",
+   "category": "Routes",
+   "published": "2026-12-19T21:00:35Z"
+  },
+  {
+   "id": "d3f3dad05533",
+   "title": "How Much Cheaper Frontier Airlines Really Is Than Delta Once You Add Bag & Seat Fees",
+   "summary": "Low-cost airlines can get close to mainline carriers if you pay for baggage.",
+   "url": "https://simpleflying.com/how-much-cheaper-frontier-airlines-really-delta-add-bag-seat-fees/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Airlines",
+   "published": "2026-12-19T21:00:17Z"
+  },
+  {
+   "id": "1bd5b4e400da",
+   "title": "Concorde: Why the Supersonic Jet Retired in 2003",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkRIOW1lel9RZnlIOUFJZ19ibnRRM3J0MDdDT0JRMWhJdmQ1clhXQVpqdVFsOE1jTEFDZFNKcGw3WjhLa0ZDWmRDS015MW9wZjg4WklOQnRKOHAzakViM0dHYm0tN0ZuZFNjaV9yZHRTcktSdG54VVlJcEhSRmJpcTJobGJpS19hQUM4RnhJd19YQTg3ZzRB?oc=5",
+   "source": "The Aviation Hub",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2026-12-19T20:00:00Z"
+  },
   {
    "id": "5d8c3e447689",
    "title": "The Specialized Ultra-Long-Haul Tool Delta Air Lines Still Misses Despite Operating The Airbus Contender",
@@ -129,6 +374,16 @@
    "lang": "en",
    "category": "Routes",
    "published": "2026-12-19T18:31:17Z"
+  },
+  {
+   "id": "99efcc8caed3",
+   "title": "Iris system to digitalise airspace goes global",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQW1wajlPZ0x4anhWekVyMGUxQkZlY2c5Z2hlZU9OWGpsNkpIeU9tRUxtdjE2WGtJWjlfR2RjRmFmY2V2UWNlbXlxYUNraFJDZkU4QnNNRFRuZi1CcXdMX1A3SGZOVVh6MF9QN18tTnVsR2RXMmE4NHZaUnlfR29STnNITGY?oc=5",
+   "source": "ESA",
+   "lang": "en",
+   "category": "ATM & Airspace",
+   "published": "2026-12-19T18:21:02Z"
   },
   {
    "id": "fa1987b94b48",
@@ -159,6 +414,16 @@
    "lang": "en",
    "category": "Manufacturers",
    "published": "2026-12-19T17:26:36Z"
+  },
+  {
+   "id": "c9c2bf67602b",
+   "title": "Nordic Air Power: Denmark, Finland, Norway and Sweden forge a 250-fighter force on NATO's northern flank",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjhPNGt2b3ZDQWtPbmhuQ3RLa01uQ2h5MC02NFhydFVTWkF3UkJBOTdoTzFuZDhzNE11RFNBaWszVFBSTngwYjFNRkYzVWZZMzNyR0NCeFFJUHlEUW5lYVhackt6c3NjTkozaDhpSjlYSXA0SWs5Vnl2MWY4Wk5zSDRFQXNmZ0hOSkN6N1VzNEVzc1IzWTRoY1ZKQjYzMnhrZUk2R3FGbVROZ0tGODd0LVZMQjRyTzM5THltR2F2QUlGcXZIUWNOMA?oc=5",
+   "source": "Defence Industry Europe",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2026-12-19T17:21:33Z"
   },
   {
    "id": "212c6a6d51d7",
@@ -341,16 +606,6 @@
    "published": "2026-12-19T13:00:56Z"
   },
   {
-   "id": "6bd3e846fa26",
-   "title": "Etihad Postpones Congo / Zimbabwe Launch to NW27",
-   "summary": "Published at 0500PCT / 1200GMT 19DEC26 Etihad Airways in recent schedule update posted planned service launch to 3 African cities by 7 months, namely Harare, Kinshasa and Lubumbashi. Revised launch dates as follows. Abu Dhabi – Harare – Lubumbashi – Abu Dhabi eff 03NOV27 3…",
-   "url": "https://www.aeroroutes.com/eng/261219-eyyr27af",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-19T12:00:35Z"
-  },
-  {
    "id": "280f974ec7c4",
    "title": "Los aeropuertos de Aena en España esperan 133.648 vuelos esta Navidad pese a huelga de Saerco",
    "summary": "",
@@ -359,16 +614,6 @@
    "lang": "es",
    "category": "ATM & Airspace",
    "published": "2026-12-19T11:43:21Z"
-  },
-  {
-   "id": "ceb613827ac5",
-   "title": "Tinubu Names NCAA Director, Egua, Nigeria’s New Representative To ICAO Council",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1dyRVdOdjBtWVhlQTNOdlpPZHdrTUwwdzk0QXBOZ2dWVDFVM2xma1puNmhTbUV5YVFHblVXTWNJckRtclpyRnN4dVM0NHdoRTU4U3pTSlNjMGFUc2JOLVlsTXBFM2U1cGxrM3FBdDUxelROR0J2bnhxNGg1WHJicTluSG1sS2l3RURRUzlkZEZ1OFBnTVhjck95WDhhODA?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "lang": "en",
-   "category": "Regulation",
-   "published": "2026-12-19T11:32:13Z"
   },
   {
    "id": "8cdc085c50ad",
@@ -389,6 +634,16 @@
    "lang": "en",
    "category": "Routes",
    "published": "2026-12-19T11:00:16Z"
+  },
+  {
+   "id": "57ec72dcf564",
+   "title": "Más de 32.000 vuelos en Canarias esta Navidad: tres aeropuertos afectados por la huelga de controladores",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGszWVBwSi1PamhXOW1yTjFLZHRMYklBNGhKNE5GbDluUjU5SkM0ZHZDelQ0T0pHeUpybmIxWXRLWWN3UkF4dGh5OWE4Y0FaRHBnUTAyMW44ZWxfOTZkd1g1VkIzMHVLSFlvaEVYLXpCOVgxWU8xck9Tek5uRkFNZHQ3clpMb3ZOZ1piMTN3NG9EZjFn0gGaAUFVX3lxTE1rU0ZDYjZFeURUYWR0aEE5dHNvZDJwcFRRN2M2M3J1UzVqNGhLeXo4Yk94Mk1XMmhNZ0VwUnVya1NKNkRGSTFiLW9VX2kyWGFnZFJFVkowNVBPZGRyS0oyVVpneDNxbm05cHVvbTdXMnZOY01hdUI3Y0l2OHBlTnNCVW1RWDY5OG9nUEI1ZjNtMUhtajV5cmdaUEE?oc=5",
+   "source": "Diario de Avisos",
+   "lang": "es",
+   "category": "ATM & Airspace",
+   "published": "2026-12-19T10:43:03Z"
   },
   {
    "id": "59f5a15862cc",
@@ -869,6 +1124,16 @@
    "lang": "en",
    "category": "Manufacturers",
    "published": "2026-12-18T18:08:12Z"
+  },
+  {
+   "id": "97a2ac9207d2",
+   "title": "Aena prevé más de 133.000 vuelos esta Navidad en plena huelga de controladores de Saerco",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdzNOWTFwaEpQMEdIX0kyV19faTE4YWhFRFRPVi1aSVQ1c2w1ZlBOWjZBdTg3ejNxSVRDb25zZk5NTzFYZlduWFdmck11blBFRi1LOFZqNGhMZ2xTZk9PM3gzN1VtbVRWdDJoeC1wbTRPQ1loZFpoT21TVzZVNFp6LUg4WG9NejdLUjJXNXBaSXh0ek82ZmhBVjhCNWRmMzhzUEpHLUQ4MVU1QUFWOU5qT2lFXzlTelpGNFBzZDJfQ2tTZFd4eVJ3UzdCQi0zdE9fQ3FNRzBJckp6aVJFOG01VmtSYkQ?oc=5",
+   "source": "20 Minutos",
+   "lang": "es",
+   "category": "ATM & Airspace",
+   "published": "2026-12-18T17:44:40Z"
   },
   {
    "id": "009f0bb69e65",
@@ -2339,276 +2604,6 @@
    "lang": "en",
    "category": "Routes",
    "published": "2026-12-17T10:15:17Z"
-  },
-  {
-   "id": "2d458015543b",
-   "title": "Preparing for EASA’s New Ground Handling Framework President Todor Ivandjikov to Open Sofema Aviation 2027 Sofia Seminar",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWENuZGNfU1MtTmpuTW9nYjJxYnN2bG55TmRPNE9GanNHZUlOb1YyS2RNbjRTQUE1Si1COGJxODE4c2lMVkVwZmdOUW50ZFNScERxMk9sd1RwTGhiZjRZRHdRSkpQN0lpWFFUQTd4QUJPOWViOWthZTRSNVdvYVNsOVVTd1luOHZwMEt4RV9DT2hnOVBoWDdQM3R2b2N5dzZOdU9rcXpMT01Kb0ZGQU5PdjIyVU8zOEc5emZYTTd1RHRXbmhheTJwLUVUdEVlczRzWEpiQVYzTmVTQWQxQ1E5Zzc0cDBtRVBxc1FLY0hmcy1VWkxJ?oc=5",
-   "source": "EIN News",
-   "lang": "en",
-   "category": "Regulation",
-   "published": "2026-12-17T10:13:00Z"
-  },
-  {
-   "id": "018632017d17",
-   "title": "Air Transat Feb 2027 Montreal – Rio de Janeiro Aircraft Changes",
-   "summary": "Published at 0300PCT / 1000GMT 17DEC26 Air Transat during the month of February 2027 schedules aircraft changes on Montreal – Rio de Janeiro Galeao route. From 01FEB27 to 16FEB27, 1 of 2 weekly service to be operated by A330-300, instead of -200. TS274 YUL1810 – 0630+1GIG 333 1…",
-   "url": "https://www.aeroroutes.com/eng/261217-tsfeb27gig",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-17T10:00:53Z"
-  },
-  {
-   "id": "736a82614363",
-   "title": "Flying the Slim Corridor: The Cost of Rerouting Cargo Around Closed Airspace",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OVnVIblJXZWdNU3kyeEttSjgxVVVWMk1MbTZsU2VBMkJDR2ZTSU4xb0hhMEFtcFcyWVVYN3BLSzBIZFczTFNGblNRdDZLNkxMa2ZvYTVndloySnBlZEh2TFZlNkZYWUNnSGNFUURYbjkybnc?oc=5",
-   "source": "Air Cargo Week",
-   "lang": "en",
-   "category": "ATM & Airspace",
-   "published": "2026-12-17T09:41:50Z"
-  },
-  {
-   "id": "9c5c99fe2974",
-   "title": "How Meituan Drone Is Using Dubai to Unlock Overseas Commercial Airspace – DailyEconomic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0dFNE1nd2lTUFdQdG1CSFdlSmJtVXRacWJQeHRWTXZjWnUxYlV0R0xicnhfRlRaVFh3dTE4WVMyMzlqb3ZxZ29Ya3hWYVNUd0lPeFR1WGpSMXlWYnhOQjNORDNpb1BmUlJyYXZnc3hUOWljOW53N2w0NXVENWNkc1pEWC00N21pR29QenlJRGNaQzgtcHN6eFpwYk5TM3ZZOHY1c0hSLTJwbHRrWnlmdndtM1VRQQ?oc=5",
-   "source": "cn.dailyeconomic.com",
-   "lang": "en",
-   "category": "ATM & Airspace",
-   "published": "2026-12-17T09:27:58Z"
-  },
-  {
-   "id": "ed2a2228ba0f",
-   "title": "Dubai and Middle East flight disruption: Saudi Arabia faces more attacks and DXB issues advice to passengers",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlM1YV9zQ25fUmxTRWlQQi1GbnRURkIyM2YzbGZ6QndPYWhvN3c4MzVDdkdYaWEtamxjcTdjUzhSejExbUFVY1RjOUFhMEVqLW1VZTdRVXRjWVcyeVB3ZlpZbEdJTURWcFZDbFhVMGpWSU0zczRyQTlGcF9TMldVWGNwSWdVcTg0bnNEeVhpTTFzMGhUclNqQ0pmeFY5YkZoZU9ZLVJZbm9wZzFiQjJSWUxGN3djekRMQjAtY1pyVDE0bUJSSjhYb1ZRRGhfeE5meFdBVndtaV9Ea0U?oc=5",
-   "source": "Condé Nast Traveller Middle East",
-   "lang": "en",
-   "category": "Industry",
-   "published": "2026-12-17T09:18:12Z"
-  },
-  {
-   "id": "05a223285925",
-   "title": "Langkawi Airport Runway Closed After Diamond DA-42 Training Aircraft Incident on Landing",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04N3FkUUVaQjN4QWNfWWZCQTR0em9IT1NuMDJ6WDdJQkZ4SC1wNXFjenE1c2RUWW1JZHhCRWFKaEZGdml3MUpXMGVNdHBTOXNaNVprX05ITkJsc0NqSWRwcGRNS1RWeFFJZnpSMlJ2SnRSZFU?oc=5",
-   "source": "Avi-Go",
-   "lang": "en",
-   "category": "Safety",
-   "published": "2026-12-17T09:10:48Z"
-  },
-  {
-   "id": "9b2ce25e74dc",
-   "title": "Premio Aena: ¿por qué la misma productora repite sin concurso por otros 909.000 euros?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54NXZGbm1VOHU3X3pOeDhYZUoxYmxJSkNReG50Z3lrRGR0eVl0WVNrbWZFcVB4Z1BEQVhCOGRvdnF6Y2VsQlZJbHgxckFqYWY3NVVDR3g4dDJ2MXIxUS1DSXpuMGM0U3JnbEhyeFliVmUtY18wZUVyVkRGcGZyUQ?oc=5",
-   "source": "Aviación Digital",
-   "lang": "es",
-   "category": "Airports",
-   "published": "2026-12-17T09:10:46Z"
-  },
-  {
-   "id": "73d54a4b9000",
-   "title": "Norwegian to launch 11 new routes connecting Nordics and Europe for summer 2027",
-   "summary": "Norwegian Air Shuttle has announced the launch of 11 new routes for the summer season of 2027, with…",
-   "url": "https://www.aerotime.aero/articles/norwegian-to-launch-11-new-routes-connecting-nordics-and-europe-for-summer-2027",
-   "source": "AeroTime",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-17T09:09:53Z"
-  },
-  {
-   "id": "1603e3f208f7",
-   "title": "The first ReFuelEU reporting cycle left SAF unclaimed. Three fixes can prevent that",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ251eUl4R2pZQ0NUUkt5U2Q0NXJnMEhWZjUtanlSdElyLVJjYThROFc2QUtMOUFNSXFoVDVORjJvaGtLeVptaTdnM2Njb2ZhWWV0MEVxTFVRc1pQV29LVEFCdHNqcnBIamJLNGlXaFJ1RzhnQ3pTeTZ4T3VGNFFsal9GMFVsY1haMmllc0w3b0ctMW1fWkpEWDJqZTl5U2dUSXNzQ3pRdXh6N28zNUYwRGJ2Qk9PRjluR2ZKMVUtc3V4MThPdjVN?oc=5",
-   "source": "SITA",
-   "lang": "en",
-   "category": "Sustainability",
-   "published": "2026-12-17T09:06:37Z"
-  },
-  {
-   "id": "4c04216f986c",
-   "title": "New Airline Orders Boeing Long-Haul Jets",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUVRwdDVwMkh5N0hJOVB3UW12Q2VOMTNOQjlvckwxQi1xVG9rWlhIUEk1Um4td0FiWkJPa1VCQ1hwUjZrTGJhZFJURHI0THZrU25wWVpmUXNNOFVQbjdhN21yTVBmbHFEb2tCd1RTbkNxbFJKUHBVNkxKX0czZDJuWFViTTVPY0tJZ3d2ZVZNT2RBcHFSVUZucmN2U0FZNkxLTnc?oc=5",
-   "source": "American Machinist",
-   "lang": "en",
-   "category": "Manufacturers",
-   "published": "2026-12-17T09:02:45Z"
-  },
-  {
-   "id": "6e02834fbb19",
-   "title": "Repsol and DHL Express to supply of SAF at Vitoria airport",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVDNzZHh0UGxtUjhwQVB0dEpEUGFEX1dIWVkwMlhxNWV1dzdEaDgzNzFKTEwtcnVWWDkzU0lVLVpNWTQyUDhVYnIwaGdPVE1qTEdRNFNvdXdjZExYY1hTMGhaSENrRm9CbnpnRUdEdk5VT3BrZzJRUGZxOUt1S2lTeGo5REM1M3RWVjc1cDJROEVPd095dUlyQnZLRklkbmlub1ZZSzVFRTNUalNCWnZ6bUtTMnBzWGZmNi1n?oc=5",
-   "source": "Hydrocarbon Engineering",
-   "lang": "en",
-   "category": "Sustainability",
-   "published": "2026-12-17T09:02:31Z"
-  },
-  {
-   "id": "802aa1db4e56",
-   "title": "France explains why US spy plane was turned away from its airspace",
-   "summary": "A US Air Force RC-135W Rivet Joint that turned back off the coast of Brittany on December 12,…",
-   "url": "https://www.aerotime.aero/articles/france-us-rc135-spy-plane-overflight-clearance",
-   "source": "AeroTime",
-   "lang": "en",
-   "category": "ATM & Airspace",
-   "published": "2026-12-17T09:01:24Z"
-  },
-  {
-   "id": "513ff94b9c59",
-   "title": "Hainan Airlines Closes Shenzhen – Auckland Bookings in March 2027",
-   "summary": "Published at 0200PCT / 0900GMT 17DEC26 Hainan Airlines in the last few days filed service changes for Shenzhen – Auckland route during the month of March 2027. Reservations for the 1 weekly flight is no longer available. Last flight for this route during Northern winter 2026/27…",
-   "url": "https://www.aeroroutes.com/eng/261217-humar27akl",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-17T09:00:42Z"
-  },
-  {
-   "id": "532cdd516de7",
-   "title": "The Big Apple's Largest Airport's Nearly $20 Billion Price Tag To Rebuild Almost Every Terminal",
-   "summary": "A drastic overhaul will ultimately see two new and two refurbished terminals operating at JFK.",
-   "url": "https://simpleflying.com/big-apple-largest-airport-nearly-20-billion-price-tag-rebuild-almost-every-terminal/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Airports",
-   "published": "2026-12-17T09:00:17Z"
-  },
-  {
-   "id": "37b404b192cc",
-   "title": "Ciberataque a Aena: datos filtrados y aeropuertos funcionando con normalidad",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlpZNllqY0dYR210bmZOV2F5UmFpdzg5OXU1Tms0MEZSb21hT1ZrclZhSFgxdjJaaWpjQkZYc3RGMndLRkZySm5lTVB6akJGZjllVTJtMXpKNUNPa2VxdTlWWFZlOUtOSU1laWFDMmUyY1l6TllmRlJ6MWl2dDkxX21zamhEOERWMllzOWlLNjVRWTFfMVZDbkg4RnRLcm5zRHh4M0w4TjU2YWJWTE9uNVJnbjVOUkdMMmgwLdIBwgFBVV95cUxPUVBSenVNLUY3aXZlRENPX0xra0pmR2d3MWV5Zmp5NmRadzFVbnoyV0xmUHZYT09BWHhyZVVxM2FBUTlOSG04SjRBS0hwSWFLS3ZRaHBIYkl1dXZsYmZyTWZqSVpfamhHV2ExbzlnbW5IR0huT0NHQUtEdWZvcnRHdnpfUnI3X1FUQjhLMTQ2OHRpMFF6V1I0Zkc5N1MxazhzV3I2QmVzVTh0YVIxT0V6bF9mdlRxdmtUMUJXNTBEM2lqQQ?oc=5",
-   "source": "Fibwi Diario",
-   "lang": "es",
-   "category": "Airports",
-   "published": "2026-12-17T08:59:06Z"
-  },
-  {
-   "id": "c74d3d7188e4",
-   "title": "Aena confirma un ciberataque: qué datos se han filtrado y cómo afecta a Canarias",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jV0llQkFDVlR0NDUxZTdGRV9LUXl4R0steUpNWXpVYUdNaTYtc2ZjN0M3NUljMGxDUC1oS3NfLUdsTWJNTm1iTTY1aTRiVlFrVXVtT3A3ZGt0WGdCUFgzVUw5OFBJYXh1UzBDaE1OSFNlVGVGaXByT05xY9IBgAFBVV95cUxONTFKbEFjWHVZQ2FOSEhjUUIyRHZJYzJDWEZnNnZJeE9Va2QySm42ZmNlRWRqU2xqMi13T1d4WGNnVTFSYUkxNnNGVmwtMjZ5NERwTXE0N0puQ0FWcExsdzJDVE9tQVM3Z05rY2pyTGJyODQxRHV2Z0l4XzN6eGZZVA?oc=5",
-   "source": "Diario de Avisos",
-   "lang": "es",
-   "category": "Airports",
-   "published": "2026-12-17T08:35:33Z"
-  },
-  {
-   "id": "4ca6815f04e6",
-   "title": "Lufthansa Feb 2027 A350-1000 Operations",
-   "summary": "Published at 0100PCT / 0800GMT 17DEC26 Lufthansa this week filed Airbus A350-1000 aircraft operations for the month of February 2027, as schedule for the new A350 variant being extended to 28FEB27 inclusive. The following operational dates are based on Munich departures, as of…",
-   "url": "https://www.aeroroutes.com/eng/261217-lhfeb27351",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-17T08:00:15Z"
-  },
-  {
-   "id": "cfbd76e1252c",
-   "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Industry",
-   "published": "2026-12-17T07:47:46Z"
-  },
-  {
-   "id": "b3c17b6b4782",
-   "title": "China’s Aviation Regulator Clarifies That New Power Bank Rules Will Have Grace Period",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVZ4OVlQc3h4WGc2VW84S3U0aHlMWHZOT2ZJTl94TGZwSHpBTnczdU4wdWY4Z1N2MF9ieDVjbnJmX0V0ZjZqZ25PQ0VaRXh0aWdVM3NURC0yTTdjWmMtanlORVpkNFhYZUh0MUVQb3FxMnJCMGEtTUF3SDJhREtUSW84LU03dEluNmRJMjlFdzE2OEJpSERFOGl1WW1KT1pHdThmZTFoZGpPbjZYZGNnYmJSYjFkTUppaGc?oc=5",
-   "source": "Yicai Global",
-   "lang": "en",
-   "category": "Regulation",
-   "published": "2026-12-17T07:35:30Z"
-  },
-  {
-   "id": "d21438cc7958",
-   "title": "AirAsia Cancels Kota Kinabalu – Seoul in NS27",
-   "summary": "Published at 0000PCT / 0700GMT 17DEC26 AirAsia at the launch of Northern summer 2027 season is cancelling Kota Kinabalu – Seoul Incheon route, becoming the overall 11th route to be cancelled across AirAsia carriers. The 1 daily flight will be cancelled from 29MAR27, which was…",
-   "url": "https://www.aeroroutes.com/eng/261217-akns27bkiicn",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-17T07:00:19Z"
-  },
-  {
-   "id": "d134fe4288ba",
-   "title": "Aena confirma acceso no autorizado y filtración de datos en su sistema",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUR4SnhuaUtueUFCU3RBYmI1cVRjNHF1bWJlMGtpQlZodTVJbzZyV3l0M1U1YzBlRzY2c2ZwYUpweU45dklCdDdPcnk1QVBqS1ZVM2ltUlBQOGVRa294ZU1oQmYtcUNJMFoydDF6ZnVhVFRpUFpWcExWTHg2Rm11ZkJQR2kzejdNUUo5dENoT2txNlBGaFM1WV8xTVp5Z1dtTElRQUktUWs0SmE3UFBWRUFaQ2pLRjRkRjZpY2hNaGZWSWpvUld6S2NQTGUtMzjSAdQBQVVfeXFMT0gyTXFNcC1zbU8yeEh4VjE2dW16eHozUXBZbWdOQ1A5b1c5S3ktd3ZCSVQ2MkQ0VzVobzh0RURBZ1FFanpRQjBBaDF5cnhqRHNHZXFUeUVxdUQ3aE5DS1pDRVBDZFdvRFQtd2pLV0ttMDNxMDFtNjhtZ0pqZFg5OVcxQjJnRlJZUFhGUUlDNjZ5LW45VlZQLVN4N1lwb2F2Q0k4NVRzeE9KZlc3bXBCZjdaclY4VDZ1RkdwVkpEZEMyNmdyRjFvbVB3SGFINi01Qy1KeWs?oc=5",
-   "source": "Diario en Positivo",
-   "lang": "es",
-   "category": "Airports",
-   "published": "2026-12-17T06:54:23Z"
-  },
-  {
-   "id": "8dc880cb2bea",
-   "title": "Boeing secures new customers for up to 25 aircraft from the 777X family",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3VMQk9UNDRDQ3Z2MnJuUmhHdWhGT0VPblZfRVdVbFpGYVFJNGdvc0hQdzlTd3lMcm14NVAxdEtyUGRyYjZfLVFiRTNsT2x4ZXBCRGxDVDRHWlpNX19kUGZsWFFLWVZ1T01wOC1FWU5FZXZXNHZjdGdnTkJNcUhFNE5yMWJzNWVWS1NWdmdDNUoyazZ5TzR0SmVhU0ZnZw?oc=5",
-   "source": "avioradar.net",
-   "lang": "en",
-   "category": "Manufacturers",
-   "published": "2026-12-17T06:31:14Z"
-  },
-  {
-   "id": "c26c8749c7b2",
-   "title": "Aena sufre un ciberataque con filtración de datos, pero mantiene la normalidad en sus aeropuertos",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUoxb1NvT19MMU1UWEVCSnh5Ujg0YVBQWmt1UkR3RTMzdm5Ud3FvdFlvTG9VSTF6YUlCTXk1U1RQcEhlcVl6QXAtaG1iN2dIcVVLMFc0NlJYUmxyQWtjcnZ5cVEyM01wdlYtNEJuWXpVR2lTZUs1cHVQbDFBdnVnOHMzUm9iLUxudGZoVm4xMFotVWwzNzZkVG52Z0hOR1VMWjNzS216UVZvUjM0STNQWU1iUVdQQ25oajFzZk43X2wxWjJad3lBTnVn?oc=5",
-   "source": "Canal Extremadura",
-   "lang": "es",
-   "category": "Airports",
-   "published": "2026-12-17T06:28:14Z"
-  },
-  {
-   "id": "aa1d5fbbd48e",
-   "title": "Zelenskyy after meeting with EU leaders in Brussels: Russia’s tactics have not changed",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPck1rRXJBVmVjRHNTOFhqZ0NFSDcwQmVnMk83UGQ5SFRScldVXzd2OFdCaHhpVWN3Ukh3NzY1UWdYWHlGZVUyTjdoTVJvbkJGOWdGcFJfNWU1MS04Ymk3b1J1NU5hZ3drdEJreFpRWWwwb0xVU0xSUGpBWERZVlJ1OE1XeHpTQ1YtZkZOTmhlZGhSYW5qeHI5ZWRvejBxYmhXMEZ1WF9WY2FVdER5eXFSZGhUYU5pQ05tVlItSA?oc=5",
-   "source": "Цензор.НЕТ",
-   "lang": "en",
-   "category": "Industry",
-   "published": "2026-12-17T06:17:00Z"
-  },
-  {
-   "id": "7343477468a5",
-   "title": "Trinity Airways Adds A330neo Osaka Service in 1Q27",
-   "summary": "Published at 2300PCT 16DEC26 / 0600GMT 17DEC26 Trinity Airways on Wednesday 16DEC26 filed second Airbus A330-900neo route in the first quarter of 2027. From 15JAN27 to 01MAR27, the new A330-900neo will operate on 1 of 5 daily Seoul Incheon – Osaka Kansai flight. TW305 ICN1600 –…",
-   "url": "https://www.aeroroutes.com/eng/261216-tw1q27kix",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-17T06:00:45Z"
-  },
-  {
-   "id": "4dfd75b9ddb5",
-   "title": "The Real Reason Why The US' Largest Airport By Land Area Is Twice The Size Of Manhattan's 14,500 Acres Of Land",
-   "summary": "Why is Denver International Airport so large, and how did it come into existence?",
-   "url": "https://simpleflying.com/real-reason-us-largest-airport-land-area-twice-size-manhattan-14500-acres-land/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Airports",
-   "published": "2026-12-17T06:00:18Z"
-  },
-  {
-   "id": "249f98b63c0b",
-   "title": "DHL sostiene el crecimiento de Vitoria en carga aérea mientras la red de Aena retrocede",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjdoRW0xOGY2QVVjT1BGdkR4LXVEaDFhc2RsT2JIUm5TbDF6ajdpM1JfOWVzaWxBM1o1dnhMWnNkWjl0VWZFQzZ4WklhczRwVV9JSzY1OGMwNkVtYmlKRmZMWlNzNWZjZERHYjlKY1pMUm5QdklTTmRhYThVdURiM2xSQjE0Ymp5bXNkUzBtTVd3RHk4Q3ZHcGpBRDNWbmJwTS1GOE80cHlyZ0RqWC1SVXlHVEhtT0ZyalV5UVJn?oc=5",
-   "source": "Información Logística",
-   "lang": "es",
-   "category": "Airports",
-   "published": "2026-12-17T05:32:00Z"
   }
  ]
 }
