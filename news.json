@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:42:46Z",
+ "updated": "2027-01-02T12:21:03Z",
  "count": 250,
  "sources": [
   "100 Knots",
@@ -90,6 +90,106 @@
   "매일경제"
  ],
  "items": [
+  {
+   "id": "c8210ea3d3e7",
+   "title": "How Much A Delta Air Lines Captain Earns Today Compared With 2004 After Inflation",
+   "summary": "The surprising truth behind the hefty sums Delta pays its pilots in 2026.",
+   "url": "https://simpleflying.com/how-much-delta-air-lines-captain-earns-today-compared-2004-inflation/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Airlines",
+   "published": "2027-01-02T12:01:21Z"
+  },
+  {
+   "id": "ed6ec042478e",
+   "title": "\"Going To Grandma's\": American Airlines Removes 8-Year-Old Flying Alone Who Couldn't Name Destination",
+   "summary": "The 8-year-old was later booked on another flight.",
+   "url": "https://simpleflying.com/american-airlines-removes-8-year-old-alone-grandma-destination/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Airlines",
+   "published": "2027-01-02T10:57:42Z"
+  },
+  {
+   "id": "4a1ba89b15ad",
+   "title": "What Pilots Actually Do During A 14-Hour Flight When The Autopilot Is Handling Everything",
+   "summary": "Modern airliners are incredibly automated, but pilots remain fully responsible for every decision during a flight. What do they actually do?",
+   "url": "https://simpleflying.com/what-pilots-actually-do-14-hour-flight-autopilot-handling-everything/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Airlines",
+   "published": "2027-01-02T10:00:20Z"
+  },
+  {
+   "id": "902a4bf99178",
+   "title": "Why The Boeing 737's Flat-Bottomed Engines Exist",
+   "summary": "How design decisions made six decades ago still shape the 737 today.",
+   "url": "https://simpleflying.com/why-boeing-737-flat-bottomed-engines-exist/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2027-01-02T09:00:20Z"
+  },
+  {
+   "id": "1851a3056a8b",
+   "title": "5 Hours To Nowhere: United Flight To Tel Aviv U-Turns Over Atlantic After Strikes On Iran",
+   "summary": "Israel’s airspace notice took effect just over two hours after departure.",
+   "url": "https://simpleflying.com/united-airlines-flight-newark-tel-aviv-u-turn-strikes-iran/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "ATM & Airspace",
+   "published": "2027-01-02T07:36:24Z"
+  },
+  {
+   "id": "1a30dcf64a7b",
+   "title": "We Tracked The US Air Force's C-17 Globemasters For A Week: The Busiest Base Wasn't In America",
+   "summary": "The aircraft spent a lot of time across the Atlantic.",
+   "url": "https://simpleflying.com/us-air-force-c-17-tracked-week-where-they-went/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2027-01-02T06:00:20Z"
+  },
+  {
+   "id": "d0cb70287cdb",
+   "title": "Southwest Airlines Flyer Praises CEO After Cold Email, But Still Faults “Lack Of Empathy\"",
+   "summary": "Southwest has made amends with the passenger, but he still intends to raise concerns with senior management.",
+   "url": "https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Airlines",
+   "published": "2027-01-02T02:40:03Z"
+  },
+  {
+   "id": "1c3bf99a7334",
+   "title": "Where Did Delta Air Lines' Boeing 747s Come From?",
+   "summary": "Delta Air Lines retired the Boeing 747 for good in December 2017.",
+   "url": "https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Manufacturers",
+   "published": "2027-01-02T02:00:20Z"
+  },
+  {
+   "id": "3fee4d91c877",
+   "title": "7 United Airlines Washington Dulles Routes With No Other DC-Area Nonstop, From Daily Toulouse To Seasonal Nice",
+   "summary": "The new services give Washington travelers more direct access to Europe, Africa, and the Caribbean while strengthening United’s international hub.",
+   "url": "https://simpleflying.com/7-united-airlines-washington-dulles-routes-no-other-dc-area-nonstop-daily-toulouse-seasonal-nice/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Airports",
+   "published": "2027-01-02T02:00:20Z"
+  },
+  {
+   "id": "43647cfb0038",
+   "title": "The Thunderbirds Fly F-16s Just 18 Inches Apart In Their Tightest Formation",
+   "summary": "How four fighter jets can yank and bank in perfect unison at 500 mph.",
+   "url": "https://simpleflying.com/thunderbirds-fly-f-16s-18-inches-apart-tightest-formation/",
+   "source": "Simple Flying",
+   "lang": "en",
+   "category": "Industry",
+   "published": "2027-01-02T01:00:20Z"
+  },
   {
    "id": "a9de57e80b8c",
    "title": "Barely Time To Lie Down: American Airlines' Flat Beds On 2-Hour Boeing 777 Flights",
@@ -2489,106 +2589,6 @@
    "lang": "en",
    "category": "Industry",
    "published": "2026-12-30T00:00:20Z"
-  },
-  {
-   "id": "44c0ca6120b1",
-   "title": "Arkhangelsk: Smartavia 737-800 Overruns Runway, 167 Safe (5N217)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHhyckFTYW5kdnlibW5EOGRmS0pidW0tV25VYjNNbUtkTGYzSU5OTUJWbVpKQWFYTXRHVEhkbWF0TzdwaXVzOEs5S0VuNWlISjJrd3RrazhZempLbEtTd2ZqNG16RTVid1NrSTJqVVpjZnU5STNQRGNHc1ZNOFNkNEt3?oc=5",
-   "source": "The Aviation Hub",
-   "lang": "en",
-   "category": "Airports",
-   "published": "2026-12-29T23:30:00Z"
-  },
-  {
-   "id": "4e96bdff9e08",
-   "title": "40 Boeing 757-200s Face Mandatory FAA Inspections Over Cracks That Could Cause Wing Separation",
-   "summary": "The new directive could affect United Airlines' entire Boeing 757-200 fleet as the carrier begins introducing its replacement.",
-   "url": "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "ATM & Airspace",
-   "published": "2026-12-29T23:17:45Z"
-  },
-  {
-   "id": "4a79fa06b3a1",
-   "title": "Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation",
-   "summary": "",
-   "url": "https://simpleflying.com/ge9x-fan-diameter-breakthrough/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Industry",
-   "published": "2026-12-29T23:00:20Z"
-  },
-  {
-   "id": "982448d823f4",
-   "title": "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
-   "summary": "US airlines can fly through Havana's airspace again, but eastern Cuba stays closed and an American 737 has been stuck at Santa Clara for four days.",
-   "url": "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "ATM & Airspace",
-   "published": "2026-12-29T22:26:38Z"
-  },
-  {
-   "id": "79716c8a549f",
-   "title": "Miami-Bound Air France Boeing 777 Intercepted By US F-16 Fighters After Reported “Security Incident”",
-   "summary": "A reported security threat prompted a Miami ground stop, fighter escort claims, and extensive screening after the Boeing 777 landed.",
-   "url": "https://simpleflying.com/miami-air-france-boeing-777-intercepted-us-f-16-fighters-security-incident/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Safety",
-   "published": "2026-12-29T21:44:35Z"
-  },
-  {
-   "id": "91483789479c",
-   "title": "Cuba Strikes and Airline Bomb Threats: Connected or Coincidence?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2VMaU9Cd3dsd01DZFA3SzcxN0dkMjBKcWxVTHU3bDd1NXNnR2xSRzltX0pwZEFacDJVd25QYkhVQXcybUFpYWlfT0N6eDlZaGpUdFlQQVJwRDluYXYzaUxaRnl1QVVtSjd4amdheTFHUmNHV3lPT2JmbnJGbEhUZW1WOUh2YW1ZaHFN?oc=5",
-   "source": "The Aviation Hub",
-   "lang": "en",
-   "category": "ATM & Airspace",
-   "published": "2026-12-29T21:38:45Z"
-  },
-  {
-   "id": "900bc31a55d4",
-   "title": "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route",
-   "summary": "Alaska's new Anchorage-Tokyo service will put the Boeing 737 MAX 8 on an extraordinary eight-hour Pacific crossing in 2027.",
-   "url": "https://simpleflying.com/8-hours-on-a-boeing-737-max-alaska-airlines-bold-new-nonstop-asia-route/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-29T21:05:21Z"
-  },
-  {
-   "id": "e427dd43af88",
-   "title": "How The Airline That Invented Lie-Flat Seats Continues To Innovate In Luxury Travel",
-   "summary": "The lie-flat seats in most business classes once only existed on British Airways, the pioneer of this concept. Even today, the airline is innovating",
-   "url": "https://simpleflying.com/how-airline-invented-lie-flat-seats-continues-luxury-travel/",
-   "source": "Simple Flying",
-   "lang": "en",
-   "category": "Airlines",
-   "published": "2026-12-29T21:00:20Z"
-  },
-  {
-   "id": "ff0e4c94196e",
-   "title": "Norwegian Adds Oslo – Mo-I-Rana in 4Q27",
-   "summary": "Published at 1400PCT / 2100GMT 29DEC26 Norwegian during Northern winter 2027/28 season plans to add domestic service on Oslo – Mo-I-Rana route, on board Boeing 737-800/MAX 8 aircraft. The airline schedules 11 weekly flights from 29OCT27. DY394 OSL1345 – 1505MQN 73H 7 DY394…",
-   "url": "https://www.aeroroutes.com/eng/261229-dynw27mqn",
-   "source": "AeroRoutes",
-   "lang": "en",
-   "category": "Routes",
-   "published": "2026-12-29T21:00:01Z"
-  },
-  {
-   "id": "6f90e47cece4",
-   "title": "American Airlines 737 Returns to Dallas After Landing Gear Fails to Retract",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDVHemY5cUgyaGE1dnl3YUFjNGkwNnUzTFVwUFBjUDE0RVJSRE51Yl9xUzdWRm9ZSkxxRENhYjR3S0tWMl82SW9DdW9EamQ4OGpMLUhQNk83WG1pZVBGT3FPRWtfVjRTSjNndmM4SHlJakRDdFZHcFpBa3I3UGtycDkzZWJ2QTBDeGJIVzRKQk1JaHF0Smx5TnhwVWpjRE5mR2FzWElFNlc?oc=5",
-   "source": "The Aviation Hub",
-   "lang": "en",
-   "category": "Airlines",
-   "published": "2026-12-29T21:00:00Z"
   }
  ]
 }
